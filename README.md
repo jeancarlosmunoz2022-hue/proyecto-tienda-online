@@ -1,2 +1,17 @@
-# proyecto-tienda-online
-Ejercicio práctico para aprender Git y GitHub.
+# Proyecto Tienda Online
+
+## Integrante
+
+Nombre: Jean Carlos 
+Carrera: Tecnologia de la Informacion 
+Materia:
+
+## Descripción
+
+Proyecto para aprender Git y GitHub.
+
+## Tecnologías
+
+- Git
+- GitHub
+- Visual Studio Code
